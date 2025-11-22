@@ -1,0 +1,211 @@
+.fon {
+    width: 1680px;
+    height: 650px;
+    background-color: black;
+ 
+}
+body{
+    overflow-x: hidden ;
+}
+.doiradiv {
+    width: 800px;
+    height: 200px;
+    margin: auto;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.doira {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.doira2 {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.doira3 {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.doira4 {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.doira5 {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+svg{
+    width: 70px;
+    height: 70px;
+}
+.wel{
+    color: orange;
+    position: relative;
+    left: 447px;
+    bottom: 5px;
+}
+.abo{
+    color: rgb(255, 255, 255);
+    position: relative;
+    left: 623px;
+    bottom: 43px;
+}
+.feat{
+    color: rgb(255, 255, 255);
+    position: relative;
+    left: 800px;
+    bottom: 83px;
+}
+.pro{
+    color: rgb(255, 255, 255);
+    position: relative;
+    left: 980px;
+    bottom: 122px;
+}
+.con{
+    color: white;
+    position: relative;
+    left: 1140px;
+    bottom: 163px;
+}
+
+.doira:hover{
+    transition: all 0.3s ease;
+    background-color: white;
+}
+.doira2:hover{
+    transition: all 0.3s ease;
+    background-color: white;
+}
+.doira3:hover{
+    transition: all 0.3s ease;
+    background-color: white;
+}
+.doira4:hover{
+    transition: all 0.3s ease;
+    background-color: white;
+}
+.doira5:hover{
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+
+
+
+
+
+.newl{
+    display: flex;
+    margin: auto;
+    position: relative;
+    bottom: 50px;
+}
+
+.new{
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(255, 255, 255);
+    margin: auto;
+}
+.agee{
+   color: orange; 
+   font-size: 20px;
+   position: relative;
+   left: 700px;
+   bottom: 70px;
+}
+
+.tempdiv{
+    width: 1100px;
+    height: 350px;
+    background-color: white;
+    margin: auto;
+    position: relative;
+    bottom: 0px;
+    box-shadow: 1px 1px 8px 1px black;
+    box-sizing: border-box;
+    display: flex;
+    
+}
+.yellow{
+    width: 1100px;
+    height: 20px;
+    background-color: orange;
+}
+
+.copyright{
+    width: 1680px;
+    height: 70px;
+    background-color: orange;
+    position: relative;
+    top: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ab{
+   position: relative;
+   bottom: 280px;
+   left: 660px;
+   font-family:Arial, Helvetica, sans-serif;
+}
+.free{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: gray;
+    position: relative;
+    bottom: 270px;
+    left: 350px;
+}
+.discover{
+    width: 150px;
+    height: 50px;
+    background-color: orange;
+    position: relative;
+    bottom: 250px;
+    left: 750px;
+    color: #343434;
+    font-size: 13px;
+    padding: 12px 18px;
+    border-radius: 3px;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+.discover:hover{
+    transition: all 0.4s;
+    background-color: white;
+    border: solid orange 0.5px; 
+}
